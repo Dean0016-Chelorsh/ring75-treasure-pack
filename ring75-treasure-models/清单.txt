@@ -1,0 +1,23 @@
+RING75 魔法书店财宝模型 · 提取清单
+==================================================================
+每个文件夹含：Model（FBX+meta）/ Materials（URP 与 Built-In 两套 .mat）/ Prefabs（URP 与 Built-In 两套 .prefab）/ Textures
+FBX 尺寸 = Blender 按 1 单位=1 米 导入后的包围盒（X x Y x Z，米）
+
+文件夹                        FBX                    材质                 贴图目录                                           来源包                            包围盒(米)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+01_古卷轴_SM_Scroll_06        SM_Scroll_06.fbx       M_PropsSetE.mat    T_PropsSetE                                    stylized_library.unitypackage  0.753 x 0.225 x 0.236
+02_黄铜罗盘_SM_Compass         SM_Compass.fbx         M_PropsSetD.mat    T_PropsSetD                                    stylized_library.unitypackage  0.253 x 0.227 x 0.080
+03_精装古书_SM_Book_05         SM_Book_05.fbx         M_PropsSetP.mat    T_PropsSetP                                    stylized_library.unitypackage  0.335 x 0.385 x 0.170
+04_古董相机_SM_Camera          SM_Camera.fbx          M_PropsSetD.mat    T_PropsSetD                                    stylized_library.unitypackage  0.409 x 0.313 x 0.377
+05_鹿王金面_Mask_Deer01        Mask_Deer01.fbx        M_Golden Mask.mat  T_GoldenMask_Color / T_GoldenMask_MetalicRoughness goldenmaskpackfreeversion_2026_25_5_04_04_00.unitypackage 0.335 x 0.232 x 0.431
+06_午夜留声机_SM_Gramophone     SM_Gramophone.fbx      M_Gramophone.mat   T_Gramophone                                   stylized_library.unitypackage  0.655 x 0.720 x 1.152
+07_观星长镜_SM_Telescope       SM_Telescope.fbx       M_Telescope.mat    T_Telescope                                    stylized_library.unitypackage  0.378 x 0.850 x 1.456
+08_倒走的座钟_SM_Clock          SM_Clock.fbx           M_Clock.mat        T_Clock                                        stylized_library.unitypackage  0.724 x 0.705 x 1.232
+
+注：
+1. stylized_library 的 7 件：贴图每组 3 张（AlbedoTransparency / Normal / MetallicSmoothness），材质 URP 与 Built-In 各一份。
+2. 罗盘与相机共用 PropsSetD；卷轴用 PropsSetE；古书用 PropsSetP。
+3. 鹿王金面：包内 M_Golden Mask.mat 的 _MetallicGlossMap 指向的 GUID(7918010c...) 在免费包里缺失（断链）；
+   包内实际给的是 T_GoldenMask_Color.png 与 T_GoldenMask_MetalicRoughness.png（RGB 全白、Alpha 有灰度）。
+   渲染预览时按 金属度=1、粗糙度=该 Alpha 反相 处理。
+4. 完整原始解包（含全部 49 个网格、材质、贴图、场景）在 D:\Downloads\ring75-treasure-assets\
